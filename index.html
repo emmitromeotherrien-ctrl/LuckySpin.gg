@@ -1,0 +1,130 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LuckySpin</title>
+<style>
+:root {
+  --bg:#0c090b;
+  --panel:#171114;
+  --red:#e33b43;
+  --gold:#f4b94e;
+}
+* { box-sizing:border-box; }
+body {
+  margin:0;
+  background:radial-gradient(ellipse at top,#40151e,transparent 50%),var(--bg);
+  color:white;
+  font-family:Arial,sans-serif;
+}
+header {
+  padding:20px 6%;
+  display:flex;
+  justify-content:space-between;
+  border-bottom:1px solid #352329;
+}
+.brand {font-size:24px;font-weight:bold;}
+.brand span {color:var(--gold);}
+button {
+  background:var(--red);
+  color:white;
+  border:0;
+  border-radius:9px;
+  padding:12px 18px;
+  font-weight:bold;
+}
+main {max-width:1050px;margin:auto;padding:30px 18px;}
+.hero {
+  background:linear-gradient(120deg,#32131c,#201619);
+  border:1px solid #5a2932;
+  padding:35px;
+  border-radius:18px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.hero h1 {font-size:42px;margin:12px 0;}
+.gold {color:var(--gold);}
+.wheel {
+  width:110px;height:110px;border-radius:50%;
+  border:8px solid var(--gold);
+  background:repeating-conic-gradient(#a82030 0 30deg,#24151a 30deg 60deg);
+  display:grid;place-items:center;font-size:30px;
+}
+.cards {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:15px;margin-top:20px;
+}
+.card {
+  background:var(--panel);
+  padding:22px;border:1px solid #352329;
+  border-radius:14px;
+}
+p {color:#b9aaae;line-height:1.5;}
+.notice {
+  margin-top:22px;padding:15px;
+  border:1px solid #594221;
+  border-radius:10px;color:var(--gold);
+}
+@media(max-width:600px) {
+  .hero {padding:22px;}
+  .hero h1 {font-size:30px;}
+  .wheel {width:75px;height:75px;}
+  .cards {grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">♠ Lucky<span>Spin</span></div>
+  <button onclick="alert('Sign-in is not connected yet.')">Sign in</button>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <div class="gold">TAP SIM REBORN • PET HUB</div>
+      <h1>Spin. Trade. Win.</h1>
+      <p>Your home for pet deposits, withdrawals and LuckySpin games.</p>
+      <button onclick="document.getElementById('pets').scrollIntoView()">Get started</button>
+    </div>
+    <div class="wheel">♠</div>
+  </section>
+
+  <h2>Active Games</h2>
+  <section class="cards">
+    <div class="card">
+      <h3>Play the House</h3>
+      <p>Challenge the LuckySpin house.</p>
+      <button onclick="alert('Game backend not connected yet.')">Play</button>
+    </div>
+    <div class="card">
+      <h3>Player vs Player</h3>
+      <p>Create or join a match.</p>
+      <button onclick="alert('Game backend not connected yet.')">Browse</button>
+    </div>
+  </section>
+
+  <h2 id="pets">Pet Management</h2>
+  <section class="cards">
+    <div class="card">
+      <h3>Deposit Pets</h3>
+      <p>Deposit pets into your LuckySpin inventory.</p>
+      <button onclick="alert('Deposits are not connected yet.')">Deposit</button>
+    </div>
+    <div class="card">
+      <h3>Withdraw Pets</h3>
+      <p>Request pets from your inventory.</p>
+      <button onclick="alert('Withdrawals are not connected yet.')">Withdraw</button>
+    </div>
+  </section>
+
+  <div class="notice">
+    Preview mode: Account sign-in, bot transfers, inventory,
+    owner approvals and live games still need to be connected.
+  </div>
+</main>
+</body>
+</html>
