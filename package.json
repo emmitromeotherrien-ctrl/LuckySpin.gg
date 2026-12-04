@@ -1,0 +1,14 @@
+
+{
+  "name": "luckyspin-web-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LuckySpin website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
